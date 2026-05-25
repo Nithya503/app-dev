@@ -1,0 +1,6 @@
+{
+  "name": "App Idea Explorer",
+  "description": "Explore high-demand application ideas across multiple industries, analyze modern market viability parameters, and generate customized app specifications using Gemini AI. Features a local developer vault to save favorites and log build progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
